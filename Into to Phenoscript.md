@@ -24,7 +24,7 @@ graph LR
 
     linkStyle default stroke:#0077be
     linkStyle 0 stroke:orange
-    style B fill:orange   ;
+    style B fill:red   ;
 
 ```
 
