@@ -26,7 +26,7 @@ graph LR
     C -- bearer_of -->  D(pato-yellow)
 
     linkStyle 0 stroke:orange
-    style B fill:#2E8B57  ;
+    style B fill:#228B22 ;
 
 ```
 
