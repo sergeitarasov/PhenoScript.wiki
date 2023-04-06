@@ -25,6 +25,7 @@ graph LR
     A(hao-female_organism:id1) -- has_part --> C(hao-radicle)
     C -- bearer_of -->  D(pato-yellow)
 
+    linkStyle default stroke:#0077be
     linkStyle 0 stroke:green
     style B fill:green ;
 
