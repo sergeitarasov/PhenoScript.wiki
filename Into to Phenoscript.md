@@ -21,13 +21,13 @@ C --> D
 ```mermaid
 graph LR
 
-    A(hao-female_organism:id1) -- .rdfs-label --> B(<font color=white>org_Grebennikovius_basilewskyi)
+    A(hao-female_organism:id1) -- .rdfs-label --> B(<font color=black>org_Grebennikovius_basilewskyi)
     A(hao-female_organism:id1) -- has_part --> C(hao-radicle)
     C -- bearer_of -->  D(pato-yellow)
 
     linkStyle default stroke:#0077be
     linkStyle 0 stroke:orange
-    style B fill:orange ;
+    style B fill:orange   ;
 
 ```
 
