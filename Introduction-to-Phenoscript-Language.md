@@ -67,7 +67,7 @@ Node .Edge Node .Edge Node;
 Node .Edge Node .Edge;
 ```
 
-## Nodes (N)
+## Nodes: `N`
 
 There are three types of nodes: class nodes, numerical nodes, and string nodes.
 
@@ -78,7 +78,7 @@ There are three types of nodes: class nodes, numerical nodes, and string nodes.
 **String nodes.** The string nodes are defined using single quotes (' ') or double quotes (" "). Users can define any string they wish.
 
 
-## Edges (.E)
+## Edges: `.E`
 
 Edges correspond to *object properties (OP)*, *data properties (DP)*, and *annotation properties (AP)* in ontology. VSCode Snippets indicate edge type as (OP), (DP), or (AP) respectively. 
 
@@ -104,11 +104,11 @@ In semantic descriptions, most edges refer to the object properties, such as `ha
 Aliases can be customized by the user. The instructions will follow.
 
 
-## Node Lists: `(N2, N3, N4)`
+## Node Lists: `(N1, N2, N3)`
 
 Node lists are constructs that enable a node to be linked compactly with multiple nodes. A node list is defined by parentheses `(...)`. A statement such as `N1 .E (N2, N3, N4);` indicates that N1 is linked to N2, N3, N4 through .E.
 
-## Nested Node Lists: `(N2 .E2 N3)`
+## Nested Node Lists: `(N1 .E N2)`
 
 A nested list is similar to a simple list, but it defines more complex relationships. A nested list statement such as `N1 .E1 (N2 .E2 N3);` indicates that N1 is linked to N2 and N3 by .E1. In addition, N2 is linked to N3 by .E2.
 
@@ -129,7 +129,7 @@ Any alphanumeric expression can be used as a tag. Instead of constantly creating
 
 ## Command Lists: `[...]`
 
-The command list is defined by square brackets `[...]` that follow a class node to which it refers. The Phenoscript compiler will execute commands specified in the list. Currently, only four commands are available that provide higher-level operations on edges and nodes.
+The command list is defined by square brackets `N[...]` that follow a class node to which it refers. The Phenoscript compiler will execute commands specified in the list. Currently, only four commands are available that provide higher-level operations on edges and nodes.
 
 The available commands:
 
