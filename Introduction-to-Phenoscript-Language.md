@@ -69,7 +69,7 @@ Node .Edge Node .Edge;
 
 ## Nodes: `N`
 
-There are three types of nodes: *class nodes*, *numerical nodes*, and *string nodes*.
+There are three types of nodes: **class nodes**, **numerical nodes**, and **string nodes**.
 
 **Class nodes.** The class nodes correspond to the ontology classes. A class node is created by selecting the appropriate term from the snippets marked with (C), which indicates it is an ontology class. Creating a node  in Phenoscript with the name of a particular class X will result in an individual belonging to that class.
 
@@ -83,7 +83,7 @@ There are three types of nodes: *class nodes*, *numerical nodes*, and *string no
 
 ## Edges: `.E`
 
-Edges correspond to *object properties (OP)*, *data properties (DP)*, and *annotation properties (AP)* in ontology. VSCode Snippets indicate edge type as (OP), (DP), or (AP) respectively. 
+Edges correspond to **object properties (OP)**, **data properties (DP)**, and **annotation properties (AP)** in ontology. VSCode Snippets indicate edge type as (OP), (DP), or (AP) respectively. 
 
 Due to the fact that Phenoscript does not check whether the edge type has been used correctly, the user should be vigilant in using them. For instance: 
 - **OP edge** can only link class nodes with other class nodes. 
@@ -93,7 +93,7 @@ Due to the fact that Phenoscript does not check whether the edge type has been u
 Note, the OP and DP edges are those that will be used when reasoning about ontologies. AP edges serve merely as annotations and are not used for reasoning.
 
 
-## Aliases
+## Aliases:
 
 In semantic descriptions, most edges refer to the object properties, such as `has_part`, `bearer_of`, and their inverses. To improve the readability of Phenoscript descriptions, aliases can be used instead of those long labels. Phenoscript has the following aliases:
 
