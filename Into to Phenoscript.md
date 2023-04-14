@@ -5,24 +5,21 @@
 
   <!-- <img align="left" src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" width="200" title="Helictopleurus sicardi"> -->
 
-<!-- <div style="display: flex; align-items: center;">
-    <img align="left" src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" width="300" title="Helictopleurus sicardi">
-    <p style="margin-left: 20px;">Let's describe some traits of this dung beetle species <a href="https://www.gbif.org/species/9555912"><i>Helictopleurus sicardi</i>.</p>
-</div> -->
 
 <a href="https://www.gbif.org/species/9555912"><img src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" alt="Helictopleurus sicardi" title="Helictopleurus sicardi" width="300" /></a>
-<p><i>Helictopleurus sicardi</i>. Let's describe some traits of this dung beetle species.</p>
+<p>Let's describe some traits of this dung beetle species <i>Helictopleurus sicardi</i>.</p>
 
 
 
 
 ```
+OTU = {
   DATA = {
-    hao-female_organism:id1 .rdfs-label 'org_Grebennikovius_basilewskyi';
+    hao-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
   }
 
   TRAITS = {
-    hao-female_organism:id1 > hao-radicle >> pato-yellow;
+    hao-male_organism:id-1 > hao-radicle >> pato-yellow;
   }
 }
 ```
@@ -32,8 +29,8 @@
 ```mermaid
 graph LR
 
-    A(hao-female_organism:id1) -- .rdfs-label --> B(<font color=black>org_Grebennikovius_basilewskyi)
-    A(hao-female_organism:id1) -- .has_part --> C(hao-radicle)
+    A(hao-male_organism:id1) -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+    A(hao-male_organism:id1) -- .has_part --> C(hao-radicle)
     C -- .bearer_of -->  D(pato-yellow)
 
     linkStyle default stroke:#0077be
