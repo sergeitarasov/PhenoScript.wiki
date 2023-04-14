@@ -95,7 +95,7 @@ Note, the OP and DP edges are those that will be used when reasoning about ontol
 
 ## Aliases
 
-In semantic descriptions, most edges refer to the object properties, such as `has_part`, `bearer_of`, and their inverse object properties. To improve the readability of Phenoscript descriptions, aliases can be used instead of those long labels. Phenoscript has the following aliases:
+In semantic descriptions, most edges refer to the object properties, such as `has_part`, `bearer_of`, and their inverses. To improve the readability of Phenoscript descriptions, aliases can be used instead of those long labels. Phenoscript has the following aliases:
 
 - `>` *has_part*
 - `<` *part_of*
@@ -113,7 +113,7 @@ Node lists are constructs that enable a node to be linked compactly with multipl
 
 ## Nested Node Lists: `(N1 .E N2)`
 
-A nested list is similar to a simple list, but it defines more complex relationships. A nested list statement such as `N1 .E1 (N2 .E2 N3);` indicates that N1 is linked to N2 and N3 by .E1. In addition, N2 is linked to N3 by .E2.
+A nested list is similar to a node list, but it defines more complex relationships. A nested list statement such as `N1 .E1 (N2 .E2 N3);` indicates that N1 is linked to N2 and N3 by .E1. In addition, N2 is linked to N3 by .E2.
 
 
 ## Negation Operator: `!`
