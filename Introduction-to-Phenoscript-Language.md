@@ -73,11 +73,10 @@ There are three types of nodes: class nodes, numerical nodes, and string nodes.
 
 **Class nodes.** The class nodes correspond to the ontology classes. A class node is created by selecting the appropriate term from the snippets marked with (C), which indicates it is an ontology class. Creating a node  in Phenoscript with the name of a particular class X will result in an individual belonging to that class.
 
-**Numerical nodes.** There are two subtypes of numerical nodes: integers and reals. 
+**Numerical nodes.** There are two subtypes of numerical nodes: integers and reals. These nodes have different usage. As an example, integers are used to indicate the number of digits, while reals are used to indicate length and other real-valued entities.
+
 - **Integer node** is identified by specifying an integer value (e.g., 2).
 - **Real node** is identified by specifying a decimal number (e.g., 2.0). 
-
-These nodes have different usage. As an example, integers are used to indicate the number of digits, while reals are used to indicate length and other real-valued entities.
 
 **String nodes.** The string nodes are defined using single quotes (' ') or double quotes (" "). Users can define any string they wish.
 
