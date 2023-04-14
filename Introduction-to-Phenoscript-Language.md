@@ -83,9 +83,9 @@ There are three types of nodes: class nodes, numerical nodes, and string nodes.
 Edges correspond to *object properties (OP)*, *data properties (DP)*, and *annotation properties (AP)* in ontology. VSCode Snippets indicate edge type as (OP), (DP), or (AP) respectively. 
 
 Due to the fact that Phenoscript does not check whether the edge type has been used correctly, the user should be vigilant in using them. For instance: 
-- OP edge can only link class nodes with other class nodes. 
-- DP edge is only capable of linking class nodes with strings or numerical nodes. 
-- AP edge can link two nodes of any type. 
+- **OP edge** can only link class nodes with other class nodes. 
+- **DP edge** is only capable of linking class nodes with strings or numerical nodes. 
+- **AP edge** can link two nodes of any type. 
 
 Note, the OP and DP edges are those that will be used when reasoning about ontologies. AP edges serve merely as annotations and are not used for reasoning.
 
