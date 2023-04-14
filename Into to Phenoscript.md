@@ -10,8 +10,9 @@
     <p style="margin-left: 20px;">Let's describe some traits of this dung beetle species <a href="https://www.gbif.org/species/9555912"><i>Helictopleurus sicardi</i>.</p>
 </div> -->
 
-[![Helictopleurus sicardi](https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg "Helictopleurus sicardi")](https://www.gbif.org/species/9555912)
-*Helictopleurus sicardi*. Let's describe some traits of this dung beetle species.
+<a href="https://www.gbif.org/species/9555912"><img src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" alt="Helictopleurus sicardi" title="Helictopleurus sicardi" width="300" /></a>
+<p><i>Helictopleurus sicardi</i>. Let's describe some traits of this dung beetle species.</p>
+
 
 
 
