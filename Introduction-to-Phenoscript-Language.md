@@ -69,7 +69,7 @@ Node .Edge Node .Edge;
 
 ## Nodes: `N`
 
-There are three types of nodes: class nodes, numerical nodes, and string nodes.
+There are three types of nodes: *class nodes*, *numerical nodes*, and *string nodes*.
 
 **Class nodes.** The class nodes correspond to the ontology classes. A class node is created by selecting the appropriate term from the snippets marked with (C), which indicates it is an ontology class. Creating a node  in Phenoscript with the name of a particular class X will result in an individual belonging to that class.
 
