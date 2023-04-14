@@ -2,6 +2,10 @@
 
 ## 'Hello World' in Phenoscript
 
+ <p align="left">
+  <img src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" width="300" title="Phenospy logo">
+</p> 
+
 ```
   DATA = {
     hao-female_organism:id1 .rdfs-label 'org_Grebennikovius_basilewskyi';
