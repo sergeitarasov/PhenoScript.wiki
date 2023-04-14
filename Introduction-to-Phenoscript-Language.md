@@ -92,7 +92,7 @@ Note, the OP and DP edges are those that will be used when reasoning about ontol
 
 ## Aliases
 
-In semantic descriptions, most edges refer to the OP, such as `has_part`, `bearer_of`, and their inverse object properties. To improve the readability of Phenoscript descriptions, aliases can be used instead of those long labels. Phenoscript has the following aliases:
+In semantic descriptions, most edges refer to the object properties, such as `has_part`, `bearer_of`, and their inverse object properties. To improve the readability of Phenoscript descriptions, aliases can be used instead of those long labels. Phenoscript has the following aliases:
 
 - `>` *has_part*
 - `<` *part_of*
