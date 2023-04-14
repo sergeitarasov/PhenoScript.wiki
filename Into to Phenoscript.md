@@ -5,12 +5,14 @@
 
   <!-- <img align="left" src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" width="200" title="Helictopleurus sicardi"> -->
 
-<div style="display: flex; align-items: center;">
-    <img align="left" src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" width="200" title="Helictopleurus sicardi">
+<!-- <div style="display: flex; align-items: center;">
+    <img align="left" src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" width="300" title="Helictopleurus sicardi">
     <p style="margin-left: 20px;">Let's describe some traits of this dung beetle species <a href="https://www.gbif.org/species/9555912"><i>Helictopleurus sicardi</i>.</p>
-</div>
+</div> -->
 
-<p></p>
+[![Helictopleurus sicardi](https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg "Helictopleurus sicardi")](https://www.gbif.org/species/9555912)
+*Helictopleurus sicardi*. Let's describe some traits of this dung beetle species.
+
 
 
 ```
