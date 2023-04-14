@@ -11,7 +11,7 @@ Let's describe some traits of a dung beetle species from the Figure above. It is
 
 
 
-```
+```py
 OTU = {
   DATA = {
     hao-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
