@@ -67,7 +67,7 @@ Node .Edge Node .Edge Node;
 Node .Edge Node .Edge;
 ```
 
-## Nodes
+## Nodes (N)
 
 There are three types of nodes: class nodes, numerical nodes, and string nodes.
 
@@ -78,7 +78,7 @@ There are three types of nodes: class nodes, numerical nodes, and string nodes.
 **String nodes.** The string nodes are defined using single quotes (' ') or double quotes (" "). Users can define any string they wish.
 
 
-## Edges
+## Edges (.E)
 
 Edges correspond to *object properties (OP)*, *data properties (DP)*, and *annotation properties (AP)* in ontology. VSCode Snippets indicate edge type as (OP), (DP), or (AP) respectively. 
 
@@ -104,30 +104,30 @@ In semantic descriptions, most edges refer to the object properties, such as `ha
 Aliases can be customized by the user. The instructions will follow.
 
 
-## Node Lists
+## Node Lists: `(N2, N3, N4)`
 
 Node lists are constructs that enable a node to be linked compactly with multiple nodes. A node list is defined by parentheses `(...)`. A statement such as `N1 .E (N2, N3, N4);` indicates that N1 is linked to N2, N3, N4 through .E.
 
-## Nested Node Lists
+## Nested Node Lists: `(N2 .E2 N3)`
 
 A nested list is similar to a simple list, but it defines more complex relationships. A nested list statement such as `N1 .E1 (N2 .E2 N3);` indicates that N1 is linked to N2 and N3 by .E1. In addition, N2 is linked to N3 by .E2.
 
 
-## Negation Operator `!`
+## Negation Operator: `!`
 
 Negation is expressed using the operator `!`. In Phenoscript, it is used to indicate the absence of a particular structure. It should be placed before the relevant edge. For instance, the statement `head !.has_part eyes` indicates that the eyes are absent. In this example, Phenoscript creates an individual that belongs to the class `head` and to the class `not (has_part some eye)`. There will be no separate individual for class `eye`, since the absence of eyes indicates a lack of observation and therefore of the individual that defines that observation. 
 
 Note, only certain edges can be followed by `!` since many negations may have no ontological meaning. So far, negations should only be used in conjunction with `has_part` and `encircles` OP edges.
 
 
-## Personalized Tags
+## Personalized Tags: `:`
 
 Phenoscript tags are used to identify the same individual in different parts of the file, since statements about the same individual may appear on different lines. A personalized tag, which is an alphanumeric identifier attached to the node via `:` operator, can be used to indicate that individuals in different lines are the same. When individuals are not tagged, Phenoscript treats them as separate individuals and assigns them unique identifiers. It is important to use tags to avoid illogical statements such as that a species has two heads. 
 
 Any alphanumeric expression can be used as a tag. Instead of constantly creating new tags, you can use the snippet *id tag*, which generates a random alphanumeric string that is unique across all statements.
 
 
-## Command Lists
+## Command Lists: `[...]`
 
 The command list is defined by square brackets `[...]` that follow a class node to which it refers. The Phenoscript compiler will execute commands specified in the list. Currently, only four commands are available that provide higher-level operations on edges and nodes.
 
