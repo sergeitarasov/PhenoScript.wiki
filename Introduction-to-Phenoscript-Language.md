@@ -1,5 +1,3 @@
-# Introduction to Phenoscript Language
-
 ## 'Hello World' in Phenoscript
 
 
