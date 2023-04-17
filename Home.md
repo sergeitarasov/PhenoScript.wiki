@@ -7,6 +7,6 @@
 
 - [Configure Phenoscript VS Code extension](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code)
 - [Install Phenospy](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy)
-- [Quick start]()
+- [Quick start](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
 
 

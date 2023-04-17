@@ -1,4 +1,4 @@
-# Quick start with Phenoscript and Phenospy
+
 
 
 <a href="https://www.gbif.org/species/9555912"><img src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" alt="Helictopleurus sicardi" title="Helictopleurus sicardi" width="300" /></a>
@@ -6,14 +6,16 @@
 Let's describe some traits of a dung beetle from the figure above. It is a male phenotype of the species [_Helictopleurus sicardi_](https://www.gbif.org/species/9555912) (Coleoptera: Scarabaeinae)  that occurs in Madagascar.
 
 
-We will describe the traits in Phenoscript language, followed by converting it into OWL format and Markdown annotated natural language description. [Here is the full version of this tutorial]().
+We will describe the traits in Phenoscript language in VScode, followed by converting it into OWL format and annotated natural language description in Markdown format using Phenospy package. [Here is the full version of this tutorial](https://github.com/sergeitarasov/PhenoScript/tree/main/examples/github_examples/Quick_start).
+
+# Requirements
 
 Start by installing [Phenoscipt VS Code extension](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscipt-VS-Code) and [Phenospy package](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy).
 
 *Note that to start using Phenoscript, one must first configure snippets in the `phs-config.yaml` file. Phenoscript extension comes with pre-cooked snippets from insect and uberon ontologies by default, which we will use in this tutorial (no separate configuration is required).*
 
 
-## Phenoscript Description
+# Phenoscript Description
 
 1. Open VS Code, create the file called `my_sicardi.phs` and save it to a separate working directory.
 2. Copy-paste the text below into 'my_sicardi.ph'. Save the file again. Done!
@@ -50,12 +52,12 @@ graph LR
 
 ```
 
-Phenoscript has the following syntax features. The symbol `:` represents a personilized tag that is any alphanumeric ID (i.e., `id-1`); this indicates that a node is the same across different lines of the code. This tag prevents us from having three different nodes referring to `uberon-male_organism`. Furthermore, the symbols `>` and '>>' are aliases which serve as shortcuts to indicate `has part` and `bearer of` relationships respectively.
+Note, Phenoscript has the following syntax features. The symbol `:` represents a personilized tag that is any alphanumeric ID (i.e., `id-1`); this indicates that a node is the same across different lines of the code. This tag prevents us from having three different nodes referring to `uberon-male_organism`. Furthermore, the symbols `>` and `>>` are aliases which serve as shortcuts to indicate `has part` and `bearer of` relationships respectively.
 
 [Introduction to Phenoscript](https://github.com/sergeitarasov/PhenoScript/wiki/Introduction-to-Phenoscript-Language) provides detailed descriptions of the language's rules.
 
 
-## Converting Phenoscript to OWL and Markdown 
+# Converting Phenoscript to OWL and Markdown 
 
 1. In your working directory, create two subdirectories `output` and `md`.
 2. Download the following `phs-config.yaml` file, open it and change the snippet folder (`snippet-dir`) to your snippet directory in VScode. The file's comments will help you locate VScode's snippet folder. The file `phs-config.yaml` contains all the necessary information for converting PHS into OWL.
