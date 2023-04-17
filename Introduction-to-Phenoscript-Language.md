@@ -40,7 +40,7 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
 
 **String nodes.** The string nodes are defined using single quotes (' ') or double quotes (" "). Users can define any string they wish.
 
-
+:hammer_and_wrench:
 <details>
 
   <summary style="font-weight: bold;">Click to expand</summary>
