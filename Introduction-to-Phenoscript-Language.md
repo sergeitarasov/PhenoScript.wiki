@@ -46,30 +46,32 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
   <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
   
   ```py
-  OTU = {
-    DATA = {
-      uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
-    }
-
-    TRAITS = {
-      uberon-male_organism:id-1 > aism-protibia >> pato-black;
-      uberon-male_organism:id-1 > aism-pronotum >> pato-convex;
-    }
+OTU = {
+  DATA = {
+    uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
   }
+
+  TRAITS = {
+    uberon-male_organism:id-1 >> pato-length .iao-is_quality_measured_as iao-measurement_datum:md-92e99a .iao-has_measurement_unit_label unit-millimeter;
+																					iao-measurement_datum:md-92e99a .iao-has_measurement_value 2.0;
+  }
+}
   ```
-  This give the following.
+All nodes in this example are class nodes except 'Helictopleurus sicardi' (string node) and '2.0' (real node). Here is the semantic graph:
 
   ```mermaid
   graph LR
 
       A(uberon-male_organism:id-1) -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
-      A(uberon-male_organism:id-1) -- .has_part --> C(aism-protibia)
-      A(uberon-male_organism:id-1) -- .has_part --> C1(aism-pronotum)
-      C -- .bearer_of -->  D(pato-black)
-      C1 -- .bearer_of -->  D1(pato-convex)
+      A(uberon-male_organism:id-1) -- .bearer_of --> C(pato-length)
+      C(pato-length) -- .iao-is_quality_measured_as --> C1(measurement_datum:md-92e99a)
+      C1(measurement_datum:md-92e99a) -- .iao-has_measurement_unit_label --> Un(unit-millimeter)
+      C1(measurement_datum:md-92e99a) -- .iao-has_measurement_value --> Val(2.0)
 
       linkStyle default stroke:#0077be
       linkStyle 0 stroke:orange
+      linkStyle 4 stroke:green
+      style Val fill:green
       style B fill:orange   ;
 
   ```
