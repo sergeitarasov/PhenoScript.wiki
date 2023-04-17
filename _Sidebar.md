@@ -1,2 +1,3 @@
-Bar 1
-Bar 2
+# Bar 1
+
+# Bar 2
