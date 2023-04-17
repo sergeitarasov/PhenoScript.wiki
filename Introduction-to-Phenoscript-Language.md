@@ -40,11 +40,10 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
 
 **String nodes.** The string nodes are defined using single quotes (' ') or double quotes (" "). Users can define any string they wish.
 
-<font color="red">This text is red!</font>
 
 <details>
 
-  <summary><b><i>:mag: Click to expand</b></i></summary>
+  <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
   
   ```py
   OTU = {
