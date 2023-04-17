@@ -40,10 +40,11 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
 
 **String nodes.** The string nodes are defined using single quotes (' ') or double quotes (" "). Users can define any string they wish.
 
+:eye_speech_bubble:
 
 <details>
 
-  <summary><strong>:eye_speech_bubble: Click to expand</strong></summary>
+  <summary><strong>:mag: Click to expand</strong></summary>
   
   ```py
   OTU = {
