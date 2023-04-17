@@ -42,8 +42,9 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
 
 
 <details>
-  <summary>Click to expand</summary>
-  
+
+  <summary class="custom-summary">Expand <i class="fa fa-plus-square"></i></summary>
+
   ```py
   OTU = {
     DATA = {
