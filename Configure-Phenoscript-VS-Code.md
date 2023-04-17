@@ -12,11 +12,11 @@ The Phenoscript VS Code extension provides syntax highlighting and snippets for 
 
 # Configure Additional Handy Features for Phenoscript Extension.
 
-A few handy features are available in VS Code that should be set up manually. They will make using Phenoscript extension more convenient.
+A few handy features are available in VS Code that should be set up manually. They will make using Phenoscript more convenient.
 
 
 
-## 1. Disable word-based suggestions in VScode.
+## 1. Disable Word-Based Suggestions in VScode.
 
 By default, VS Code displays any text you have ever entered in your file as snippets in the auto-complete menu. It would be much better to disable this option for Phenoscript `.phs` files. Here is how to do it.
 
