@@ -57,6 +57,22 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
     }
   }
   ```
+  This give the following.
+
+  ```mermaid
+  graph LR
+
+      A(uberon-male_organism:id-1) -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+      A(uberon-male_organism:id-1) -- .has_part --> C(aism-protibia)
+      A(uberon-male_organism:id-1) -- .has_part --> C1(aism-pronotum)
+      C -- .bearer_of -->  D(pato-black)
+      C1 -- .bearer_of -->  D1(pato-convex)
+
+      linkStyle default stroke:#0077be
+      linkStyle 0 stroke:orange
+      style B fill:orange   ;
+
+  ```
 
 </details>
 
