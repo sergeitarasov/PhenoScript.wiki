@@ -6,8 +6,7 @@
 
 <a href="https://www.gbif.org/species/9555912"><img src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" alt="Helictopleurus sicardi" title="Helictopleurus sicardi" width="300" /></a>
 
-Let's describe some traits of a dung beetle species from the Figure above. It is a male phenotype of [_Helictopleurus sicardi_](https://www.gbif.org/species/9555912) that occurs in Madagascar.
-
+Let's describe some traits of a dung beetle from the Figure above. It is a male phenotype of the species [_Helictopleurus sicardi_](https://www.gbif.org/species/9555912) that occurs in Madagascar.
 
 
 
