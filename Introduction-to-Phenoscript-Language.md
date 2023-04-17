@@ -1,23 +1,3 @@
-<style>
-.custom-summary {
-  font-size: 18px;
-  color: #333;
-  background-color: #f5f5f5;
-  padding: 10px;
-  border-radius: 5px;
-}
-
-.custom-summary::before {
-  content: "";
-  display: inline-block;
-  width: 16px;
-  height: 16px;
-  margin-right: 10px;
-  background-image: url("path/to/custom-icon.png");
-  background-size: cover;
-}
-</style>
-
 Here are all the general rules for writing Phenoscript descriptions.
 
 ## Comments
@@ -63,8 +43,7 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
 
 <details>
 
-  <summary class="custom-summary">Expand <i class="fa fa-plus-square"></i></summary>
-
+  <summary style="color: #1E90FF;">Click to expand</summary>
   ```py
   OTU = {
     DATA = {
