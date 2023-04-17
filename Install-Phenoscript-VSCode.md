@@ -22,10 +22,8 @@ By default, the snippets in VS Code will alsodisplay any text that you have ever
 
 ```json
 {
-// something is here ...
 
  "security.workspace.trust.untrustedFiles": "open",
-// something is here ...
 
 "settingsSync.ignoredSettings": []
 }
@@ -35,10 +33,8 @@ By default, the snippets in VS Code will alsodisplay any text that you have ever
 
 ```json
 {
-// something is here ...
 
  "security.workspace.trust.untrustedFiles": "open",
-// something is here ...
 
 "[phs]": {"editor.wordBasedSuggestions": false },
 "settingsSync.ignoredSettings": []
@@ -60,10 +56,8 @@ This handy feautre allows to quickly find the words and subwords in the text.
 
 ```json
 {
-// something is here ...
 
  "security.workspace.trust.untrustedFiles": "open",
-// something is here ...
 
 "[phs]": {"editor.wordBasedSuggestions": false },
 
