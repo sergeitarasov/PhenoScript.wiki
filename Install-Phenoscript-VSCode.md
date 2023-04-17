@@ -22,10 +22,10 @@ By default, the snippets in VS Code will alsodisplay any text that you have ever
 
 ```json
 {
-...
+// something is here ...
 
  "security.workspace.trust.untrustedFiles": "open",
-...
+// something is here ...
 
 "settingsSync.ignoredSettings": []
 }
@@ -35,10 +35,10 @@ By default, the snippets in VS Code will alsodisplay any text that you have ever
 
 ```json
 {
-...
+// something is here ...
 
  "security.workspace.trust.untrustedFiles": "open",
-...
+// something is here ...
 
 "[phs]": {"editor.wordBasedSuggestions": false },
 "settingsSync.ignoredSettings": []
@@ -60,35 +60,35 @@ This handy feautre allows to quickly find the words and subwords in the text.
 
 ```json
 {
-...
+// something is here ...
 
  "security.workspace.trust.untrustedFiles": "open",
-...
+// something is here ...
 
 "[phs]": {"editor.wordBasedSuggestions": false },
 
 "workbench.colorCustomizations": {
     "editor.selectionBackground":
     "#FFFF96", 
-    //選取字色 'you can set other color'
+    // 'you can set other color'
     "editor.findMatchBackground":
     "#FFFF96", 
-    //搜索選取字色 'you can set other color'
+    // 'you can set other color'
     "editor.selectionHighlightBackground":
     "#8f0541d4", 
-    //選取字改透明色 'required important'
+    // 'required important'
     "editor.findMatchHighlightBackground":
     "#00000000", 
-    //搜索選取字改透明色 'required important'
+    // 'required important'
     "editor.wordHighlightBackground":
     "#00000000", 
-    //全文相同選取字改透明色 'required important'
+    //'required important'
     "editorBracketMatch.border":
     "#FF0000", 
-    //括號的框線色 'you can set other color'
+    //'you can set other color'
     "editorBracketMatch.background":
     "#0052cc" 
-    //括號的背景色 'you can set other color'
+    // 'you can set other color'
 },
 
 "settingsSync.ignoredSettings": []
