@@ -44,6 +44,7 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
 <details>
 
   <summary style="color: #1E90FF;">Click to expand</summary>
+  
   ```py
   OTU = {
     DATA = {
