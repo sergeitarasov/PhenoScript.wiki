@@ -1,4 +1,4 @@
-# My GitHub Page
+# Phenoscript & Phenospy wiki
 
 <!-- Begin sidebar -->
 
@@ -11,7 +11,7 @@
   - [Projects](#)
   - [Contact](#)
   
-  ## Social Media
+  ## Links
   
   - [Twitter](#)
   - [LinkedIn](#)
