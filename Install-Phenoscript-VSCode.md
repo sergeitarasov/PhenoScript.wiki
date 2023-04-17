@@ -21,7 +21,6 @@ A few handy features are available in VS Code that should be set up manually. Th
 By default, VS Code displays any text you have ever entered in your file as snippets in the auto-complete menu. It would be much better to disable this option for Phenoscript `.phs` files. Here is how to do it.
 
 1. Open VS Code and press the Ctrl+Shift+P shortcut (or “Cmd+Shift+P on macOS) to access the Command Palette. 
-
 2. In the Command Palette's search bar type “settings.json” and from the drop-down menu select "Open User Settings JSON". It will open a settings.json file that looks like this:
 
 
@@ -57,7 +56,7 @@ This handy feature allows you to quickly find the same words and subwords in the
 1. Navigate to VS Code Extensions, type in [highlight-icemode extension](https://marketplace.visualstudio.com/items?itemName=iceliu.highlight-icemode) in the search bar and install it.
 2. Open VS Code and press the Ctrl+Shift+P shortcut (or “Cmd+Shift+P on macOS) to access the Command Palette. 
 3. In the Command Palette's search bar type “settings.json” and from the drop-down menu select "Open User Settings JSON". It will open the settings.json file.
-4. Add the text embedded within this scope `"workbench.colorCustomizations": {...}` to the settings.json. So, the final text in the file looks like this:
+4. Add the text embedded within this scope `"workbench.colorCustomizations": {...},` to the settings.json. So, the final text in the file looks like this:
 
 ```json
 {
