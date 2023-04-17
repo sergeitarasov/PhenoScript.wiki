@@ -1,3 +1,23 @@
+<style>
+.custom-summary {
+  font-size: 18px;
+  color: #333;
+  background-color: #f5f5f5;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.custom-summary::before {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 10px;
+  background-image: url("path/to/custom-icon.png");
+  background-size: cover;
+}
+</style>
+
 Here are all the general rules for writing Phenoscript descriptions.
 
 ## Comments
