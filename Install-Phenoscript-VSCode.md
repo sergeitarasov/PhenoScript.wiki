@@ -3,17 +3,11 @@
 
 The Phenoscript VS Code extension provides syntax highlighting and snippets for writing Phenoscript descriptions. Here's how to install it.
 
-
 1. Open VS Code and click on the Extensions icon in the left-hand sidebar (or press Ctrl+Shift+X on Windows or Cmd+Shift+X on Mac).
-
 2. In the search bar at the top of the Extensions panel, type in the extension name 'Phenoscript'.
-
 3. Select the 'Phenoscript' extension from the search results.
-
 4. Click the "Install" button on the extension's page.
-
 5. Wait for the installation to complete. This may take a few moments.
-
 6. After the installation is complete, the extension will be enabled in VS Code and you can start using it. Restarting VS Code may be necessary.
 
 # Configure Additional Handy Features for Phenoscript Extension.
