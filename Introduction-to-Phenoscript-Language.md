@@ -46,18 +46,21 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
   <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
   
   ```py
+
 OTU = {
   DATA = {
     uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
   }
 
   TRAITS = {
-    uberon-male_organism:id-1 >> pato-length .iao-is_quality_measured_as iao-measurement_datum:md-92e99a 
-    .iao-has_measurement_unit_label unit-millimeter;
-		  iao-measurement_datum:md-92e99a .iao-has_measurement_value 2.0;
+    uberon-male_organism:id-1 >> pato-length .iao-is_quality_measured_as 
+      iao-measurement_datum:md-92e99a .iao-has_measurement_unit_label unit-millimeter;
+		  
+    iao-measurement_datum:md-92e99a .iao-has_measurement_value 2.0;
   }
 }
   ```
+
 All nodes in this example are class nodes except 'Helictopleurus sicardi' (string node) and '2.0' (real node). Here is the semantic graph:
 
   ```mermaid
