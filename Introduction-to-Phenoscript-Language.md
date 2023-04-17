@@ -52,8 +52,9 @@ OTU = {
   }
 
   TRAITS = {
-    uberon-male_organism:id-1 >> pato-length .iao-is_quality_measured_as iao-measurement_datum:md-92e99a .iao-has_measurement_unit_label unit-millimeter;
-																					iao-measurement_datum:md-92e99a .iao-has_measurement_value 2.0;
+    uberon-male_organism:id-1 >> pato-length .iao-is_quality_measured_as iao-measurement_datum:md-92e99a 
+    .iao-has_measurement_unit_label unit-millimeter;
+		  iao-measurement_datum:md-92e99a .iao-has_measurement_value 2.0;
   }
 }
   ```
