@@ -5,8 +5,8 @@
 
 # Phenoscript & Phenospy User Guide
 
-- [Home](/)
-- [Configure the Phenoscript VS Code extension](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code)
+- [Configure Phenoscript VS Code extension](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code)
 - [Install Phenospy](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy)
+- [Quick start]()
 
 
