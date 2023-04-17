@@ -10,7 +10,7 @@ We will describe the traits in Phenoscript language in VScode, followed by conve
 
 # Requirements
 
-Start by installing [Phenoscipt VS Code extension](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscipt-VS-Code) and [Phenospy package](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy).
+Install [Phenoscipt VS Code extension](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscipt-VS-Code) and [Phenospy package](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy).
 
 *Note that to start using Phenoscript, one must first configure snippets in the `phs-config.yaml` file. Phenoscript extension comes with pre-cooked snippets from insect and uberon ontologies by default, which we will use in this tutorial (no separate configuration is required).*
 
@@ -52,7 +52,7 @@ graph LR
 
 ```
 
-Note, Phenoscript has the following syntax features. The symbol `:` represents a personilized tag that is any alphanumeric ID (i.e., `id-1`); this indicates that a node is the same across different lines of the code. This tag prevents us from having three different nodes referring to `uberon-male_organism`. Furthermore, the symbols `>` and `>>` are aliases which serve as shortcuts to indicate `has part` and `bearer of` relationships respectively.
+Note, Phenoscript has the following syntax features. The symbol `:` represents a personilized tag that is any alphanumeric ID (i.e., `id-1`); this indicates that a node is the same across different lines of the code. This tag prevents us from having three different individuals (nodes) referring to `uberon-male_organism`. Furthermore, the symbols `>` and `>>` are aliases which serve as shortcuts to indicate `has part` and `bearer of` relationships respectively.
 
 [Introduction to Phenoscript](https://github.com/sergeitarasov/PhenoScript/wiki/Introduction-to-Phenoscript-Language) provides detailed descriptions of the language's rules.
 
