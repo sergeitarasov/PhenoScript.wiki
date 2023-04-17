@@ -1,4 +1,4 @@
-# Phenoscript Language
+Here are all the general rules for writing Phenoscript descriptions.
 
 ## Comments
 
@@ -12,7 +12,7 @@ Phenoscript requires semantic statements to be declared within OTU (Operational 
 # this is a comment
 OTU = { # OTU block
   DATA = {} # DATA subblock
-  TRAITS = {} # Traits subblock
+  TRAITS = {} # TRIATS subblock
 }
 ```
 
@@ -22,9 +22,9 @@ A Phenoscript statement consists of a sequence of nodes (N) and edges (.E). Edge
 
 ```py
 # Correct statement
-Node .Edge Node .Edge Node;
+N .E N .E N;
 # Incorrect statement
-Node .Edge Node .Edge;
+N .E N .E;
 ```
 
 ## Nodes: `N`
@@ -39,6 +39,25 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
 - **Real node** is identified by specifying a decimal number (e.g., 2.0). 
 
 **String nodes.** The string nodes are defined using single quotes (' ') or double quotes (" "). Users can define any string they wish.
+
+
+<details>
+  <summary>Click to expand</summary>
+  
+  ```py
+  OTU = {
+    DATA = {
+      uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
+    }
+
+    TRAITS = {
+      uberon-male_organism:id-1 > aism-protibia >> pato-black;
+      uberon-male_organism:id-1 > aism-pronotum >> pato-convex;
+    }
+  }
+  ```
+
+</details>
 
 
 ## Edges: `.E`

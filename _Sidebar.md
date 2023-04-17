@@ -13,9 +13,8 @@
   
   ## Links
   
-  - [Twitter](#)
-  - [LinkedIn](#)
-  - [GitHub](#)
+  - [GitHub: Phenoscript VS Code](#)
+  - [GitHub: Phenospy](#)
   
 </div>
 
@@ -23,5 +22,5 @@
 
 ## Welcome
 
-Welcome to my GitHub page! This is where I showcase my latest projects and share my thoughts on various topics related to software development.
+Welcome to Phenoscript & Phenospy GitHub pages! Here you can find tutorials and documentation here for Phenoscript & Phenospy, as well as other methods dealing with sematic description of phenotypes.
 

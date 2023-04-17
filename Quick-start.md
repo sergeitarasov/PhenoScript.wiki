@@ -1,7 +1,3 @@
----
-title: ""
----
-
 
 <a href="https://www.gbif.org/species/9555912"><img src="https://raw.githubusercontent.com/sergeitarasov/PhenoScript/main/examples/img/H_sicardi.jpg" alt="Helictopleurus sicardi" title="Helictopleurus sicardi" width="300" /></a>
 
@@ -12,7 +8,7 @@ We will describe the traits in Phenoscript language in VScode, followed by conve
 
 # Requirements
 
-Install [Phenoscipt VS Code extension](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscipt-VS-Code) and [Phenospy package](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy).
+First, install [Phenoscipt VS Code extension](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code) and [Phenospy package](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy).
 
 *Note that to start using Phenoscript, one must first configure snippets in the `phs-config.yaml` file. Phenoscript extension comes with pre-cooked snippets from insect and uberon ontologies by default, which we will use in this tutorial (no separate configuration is required).*
 
