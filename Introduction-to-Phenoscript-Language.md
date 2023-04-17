@@ -43,7 +43,7 @@ There are three types of nodes: **class nodes**, **numerical nodes**, and **stri
 :hammer_and_wrench:
 <details>
 
-  <summary><strong>Click to expand</strong></summary>
+  <summary><strong>Click to expand :hammer_and_wrench: </strong></summary>
   
   ```py
   OTU = {
