@@ -416,7 +416,7 @@ The available commands:
 
     ```
 
-  The semantic graph is:
+  The semantic graph is below (the self-loop via *has_trait* for *uberon-male_organism:id-1* is not shown dur to rendering problem on github).
 
     ```mermaid
     graph LR
