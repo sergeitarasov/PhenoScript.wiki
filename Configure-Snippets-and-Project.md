@@ -17,7 +17,7 @@ Start your descriptions by configuring this file. You may modify the [precooked 
 
 - Specify the namespaces for the terms to be imported. Only terms for the specified namapaces will be imported. 
 
-When the file YAML has been configured, create the snippets for VS Code Phenoscript extension by using Phenospy (see the code below). Snippets will be automatically copied into the extension directory specified in the YAML file. 
+When the file YAML has been configured, make the snippets for VS Code Phenoscript extension by using Phenospy (see the code below). Snippets will be automatically copied into the extension directory specified in the YAML file. 
 
 *Note: Phenoscript already includes precooked snippets to describe insect phenotypes by default, so you may skip this step of creating the snippets.*
 
@@ -32,3 +32,14 @@ yaml_file = 'path to phs-config.yaml'
 make_vscodeSnips(yaml_file)
 
 ```
+
+
+# Using snippets in Phenoscript VS Code extension
+
+Once you begin typing the first letters of an ontological entity, VS Code will automatically show you the math terms that were imported as snippets from the designated ontologies.  It is only necessary to select the appropriate term.
+
+Moreover, Phenoscript extension provides some built-in snippets that can be used to write code more quickly:
+
+- Upon typing `tmp`, you will find some code snippets for certain types of traits that require complex semantic statements.
+
+- If you type `id-tag` and click enter, a unique personalized tag will be created to be used in the descriptions.
