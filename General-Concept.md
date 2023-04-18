@@ -1,3 +1,5 @@
+(UNDER DEVELOPMENT)
+
 It may be helpful to view the semantic description of species as a graph where nodes represent phenotypic features and edges represent relationships among the nodes. Phenoscritpt aims at providing the simplest and  user-friendly approach to constructing such graphs. 
 
 Specifically, nodes represent a particular instance or entity that belongs to a certain ontology class. A morphologist would define a node as a particular anatomical observation about a particular organism or group of organisms. The observation that your cat has claws, for example, corresponds to creating a node in Phenoscritpt. Additionally, nodes can represent (meta)data about morphological (or other) observations, such as length of morphological structure, voucher id, or any other kind of information. 
