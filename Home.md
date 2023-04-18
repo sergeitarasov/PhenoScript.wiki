@@ -5,8 +5,42 @@
 
 # Phenoscript & Phenospy User Guide
 
-- [Configure Phenoscript VS Code extension](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code)
+*-- From description to knowledge --*
+
+## General Workflow
+
+
+In general, the steps involved in creating semantic descriptions with Pheoscript are as - follows:
+
+- Install [Phenoscript for VS Code](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code), and the [Phenospy Python package](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy).
+
+- Configure your project and snippets.
+
+- Describe your phenotypes in VS Code using Phenoscipt.
+  - See [Quick Start](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
+  
+- Convert Phenoscipt code into OWL using Phenospy.
+  - See [Quick Start](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
+
+- Using OWL, you can:
+
+  - Create an [annotated natural language descriptions]((https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)) in Markdown format.
+
+  - Submit OWL to Pheno-Repo (under development).
+
+  - Compare phenotypes using computers (under development).
+
+
+## Content
+
+- [About Semantic Descriptions](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
+- [Intro to Phenoscript Language](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
+- [Install Phenoscript](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code)
+
 - [Install Phenospy](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy)
-- [Quick start](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
+
+- [Quick Start](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
+
+- [Issues](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
 
 

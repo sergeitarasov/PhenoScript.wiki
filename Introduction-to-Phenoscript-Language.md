@@ -21,7 +21,7 @@ Aliases can be customized by the user. The instructions will follow.
 
 ## Code Blocks
 
-Phenoscript requires semantic statements to be declared within OTU (Operational Taxonomic Unit) code blocks. As a general rule, an OTU block corresponds to a particular species or specimen. There are two sublocks in each OTU block. A sublock DATA contains statements regarding metadata for an OTU. Statements about traits are included in the sublock TRAITS. Curly braces are used to define blocks and subblocks. There can be multiple OTU blocks in a Phenoscript file. To insert use snippet `tmp insrt OTU`.
+Phenoscript requires semantic statements to be declared within OTU (Operational Taxonomic Unit) code blocks. As a general rule, an OTU block corresponds to a particular species or specimen. There are two sublocks in each OTU block. A sublock DATA contains statements regarding metadata for an OTU. Statements about traits are included in the sublock TRAITS. Curly braces are used to define blocks and subblocks. There can be multiple OTU blocks in a Phenoscript file. To insert use snippet `tmp insert OTU`.
 
 ```py
 # this is a comment
