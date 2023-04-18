@@ -291,7 +291,7 @@ This example means that protibia are absent. Its semantic graph is:
   ```mermaid
   graph LR
 
-      A("uberon-male_organism:id-1<br>&<br>NOT (has_part SOME aism-protibia)") -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+      A("uberon-male_organism:id-1<br>AND<br>NOT (has_part SOME aism-protibia)") -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
 
       linkStyle default stroke:#0077be
       linkStyle 0 stroke:orange
@@ -395,7 +395,7 @@ The command list is defined by square brackets `N[...]` that follow a class node
 
 The available commands:
 
-- `linksTraits` (*Usage:* `[linksTraits = True]`). By using this command, traits can be linked to specific organisms for downstream queries. As soon as a node in the DATA subblock is marked as `linksTraits = True`, it will be related to all other nodes in the TRAITS subblock via the `has_trait` annotation. Only use the linksTraits command for organismal nodes.
+- `linksTraits` (*Usage:* `[linksTraits = True]`). By using this command, traits can be linked to specific organisms for downstream queries. As soon as a node in the DATA subblock is marked as `linksTraits = True`, it will be related to all other nodes in the TRAITS subblock via the [has_trait](https://github.com/sergeitarasov/PhenoScript/PHS_0000017) annotation. Only use the linksTraits command for organismal nodes.
 
   <details>
 
@@ -405,26 +405,34 @@ The available commands:
 
 
   OTU = {
-    DATA = {
-      uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
-    }
+      DATA = {
+        uberon-male_organism:id-1[linksTraits = True] .rdfs-label 'Helictopleurus sicardi';
+      }
 
-    TRAITS = {
-      uberon-male_organism:id-1 !> aism-protibia; 
+      TRAITS = {
+        uberon-male_organism:id-1 > aism-protibia >> pato-red; 
       }
   }
 
     ```
 
-  This example means that protibia are absent. Its semantic graph is:
+  The semantic graph is:
 
     ```mermaid
     graph LR
 
-        A("uberon-male_organism:id-1<br>&<br>NOT (has_part SOME aism-protibia)") -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+        A(uberon-male_organism:id-1) -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+        A(uberon-male_organism:id-1) -- .has_part --> C(aism-protibia)
+        C(aism-protibia) -- .bearer_of --> R(pato-red)
+        A(uberon-male_organism:id-1) -- .has_trait --> C(aism-protibia)
+        A(uberon-male_organism:id-1) -- .has_trait --> R(pato-red)
+        A(uberon-male_organism:id-1) -- .has_trait --> A(uberon-male_organism:id-1)
 
         linkStyle default stroke:#0077be
         linkStyle 0 stroke:orange
+        linkStyle 3 stroke:orange
+        linkStyle 4 stroke:orange
+        linkStyle 5 stroke:orange
         style B fill:orange   ;
 
     ```
@@ -435,6 +443,148 @@ The available commands:
 
 - `exclude` (*Usage:* `[exclude = True]`). By using this command, a node in the TRAITS subblock is excluded from being linked via `has_trait` annotation with a `linksTraits = True` node. When you use individuals from different OTUs in the TRAITS subblock, you must use this command. A good example of this would be when comparing entity of one OTU with another.
 
+
+  <details>
+
+    <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
+    
+    ```py
+  # first OTU
+  OTU = {
+      DATA = {
+        uberon-male_organism:id-1[linksTraits = True] .rdfs-label 'Helictopleurus sicardi';
+      }
+
+      TRAITS = {
+        uberon-male_organism:id-1 > aism-protibia >> pato-length:id-1L |>| pato-length:id-2L[exclude = True]; 
+      }
+  }
+
+  # second OTU
+  OTU = {
+      DATA = {
+        uberon-male_organism:id-2[linksTraits = True] .rdfs-label 'Helictopleurus quadripunctatus';
+      }
+
+      TRAITS = {
+        uberon-male_organism:id-2 > aism-protibia >> pato-length:id-2L |<| pato-length:id-1L[exclude = True];
+      }
+  }
+
+    ```
+
+  The individuals *pato-length:id-1L* and *pato-length:id-1L* belong to different specimens and, thereby, [has_trait](https://github.com/sergeitarasov/PhenoScript/PHS_0000017) annotation should not link: (i) *uberon-male_organism:id-1* with *pato-length:id-2L*, and (ii) *uberon-male_organism:id-2* with *pato-length:id-1L* . This is indicated by `[exclude = True]`. 
+  
+  For the descriptions above, the sematic graph where .has_trait links are omitted for vizualizations is: 
+
+    ```mermaid
+    graph LR
+
+        A(uberon-male_organism:id-1) -- .rdfs-label --> B(<font color=black>H. sicardi)
+        A(uberon-male_organism:id-1) -- .has_part --> C(aism-protibia)
+        C(aism-protibia) -- .bearer_of --> L1(pato-length:id-1L)
+        L1(pato-length:id-1L) -- increased_in_magnitude_relative_to --> L2(pato-length:id-2L)
+        A2(uberon-male_organism:id-2) -- .rdfs-label --> B2(<font color=black>H. quadripunctatus)
+        C2(aism-protibia) -- .bearer_of --> L2(pato-length:id-2L)
+        L2(pato-length:id-2L)  -- decreased_in_magnitude_relative_to --> L1(pato-length:id-1L)
+        A2(uberon-male_organism:id-2) -- .has_part --> C2(aism-protibia)
+
+
+        linkStyle default stroke:#0077be
+        linkStyle 0 stroke:orange
+        linkStyle 4 stroke:orange
+        style B2 fill:orange 
+        style B fill:orange   ;
+
+    ```
+    Here is the part of that graph that depicts only *.has_trait* and *.rdfs-label* links:
+
+    ```mermaid
+    graph LR
+
+        A(uberon-male_organism:id-1) -- .rdfs-label --> B(<font color=black>H. sicardi)
+        A(uberon-male_organism:id-1) -- .has_trait --> C(aism-protibia)
+        A(uberon-male_organism:id-1) -- .has_trait --> L1(pato-length:id-1L)
+        A2(uberon-male_organism:id-2) -- .rdfs-label --> B2(<font color=black>H. quadripunctatus)
+        A2(uberon-male_organism:id-2) -- .has_trait --> L2(pato-length:id-2L)
+        A2(uberon-male_organism:id-2) -- .has_trait --> C2(aism-protibia)
+
+
+        linkStyle default stroke:#0077be
+        linkStyle 0 stroke:orange
+        linkStyle 1 stroke:orange
+        linkStyle 2 stroke:orange
+        linkStyle 3 stroke:orange
+        linkStyle 4 stroke:orange
+        linkStyle 5 stroke:orange
+        style B2 fill:orange 
+        style B fill:orange   ;
+
+    ```
+
+  </details>
+
+
+
+
+
 - `this` (*Usage:* `[this = True]`). By using this command, an alias will be created that allows a node to be referenced by the keyword `this` within the TRAITS subblock. For instance, in the TRAITS subblock, an organism (specified in the DATA subblock) must be linked to trait statements via `has_part`. A personalized tag is attached to each organism individual, which makes copying and pasting it through lines a time-consuming task. In this case, you can mark the organism node as `this = True` and refer to it as `this`.
 
+  <details>
+
+    <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
+    
+    ```py
+
+
+  OTU = {
+      DATA = {
+        uberon-male_organism[this = True] .rdfs-label 'Helictopleurus sicardi';
+      }
+
+      TRAITS = {
+        this > aism-protibia >> pato-red; 
+      }
+  }
+
+  # The above is the same as this:
+    
+  OTU = {
+      DATA = {
+        uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
+      }
+
+      TRAITS = {
+        uberon-male_organism:id-1 > aism-protibia >> pato-red; 
+      }
+  }
+
+    ```
+
+  </details>
+
+
 - `cls` (*Usage:* `[cls = <class node>]`). An individual's multiclass membership can be specified using `cls` command. For example, `cls='dwc-Organism'` assigns the node to class `dwc-Organism`. A command list may contain more than one cls statement.
+
+  <details>
+
+  The code below places the individual uberon-male_organism in two classes: uberon-male_organism and dwc-Organism.
+
+    <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
+    
+    ```py
+
+
+  OTU = {
+      DATA = {
+        uberon-male_organism[cls = 'dwc-Organism', this = True] .rdfs-label 'Helictopleurus sicardi';
+      }
+
+      TRAITS = {
+        this > aism-protibia >> pato-red; 
+      }
+  }
+
+    ```
+
+  </details>
