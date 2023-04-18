@@ -44,8 +44,8 @@ In general, the steps involved in creating semantic descriptions with Pheoscript
 
 - [Quick Start](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
 
-- [Configure snippets](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Snippets-and-Project.md)
+- [Configure snippets](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Snippets-and-Project)
 
-- [Issues](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
+- [Issues](https://github.com/sergeitarasov/PhenoScript/wiki/Issues)
 
 
