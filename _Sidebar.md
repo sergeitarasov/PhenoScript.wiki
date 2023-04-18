@@ -6,15 +6,20 @@
   
   ## Navigation
   
-  - [Home](#)
-  - [About](#)
-  - [Projects](#)
-  - [Contact](#)
+  - [Intro to Phenoscript Language](https://github.com/sergeitarasov/PhenoScript/wiki/Introduction-to-Phenoscript-Language)
+  - [About Semantic Descriptions](https://github.com/sergeitarasov/PhenoScript/wiki/General-Concept)
+  - [Install Phenoscript](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code)
+  - [Install Phenospy](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy)
+  - [Quick Start](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
+  - [Configure snippets](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Snippets-and-Project.md)
+  - [Issues](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
   
   ## Links
   
-  - [GitHub: Phenoscript VS Code](#)
-  - [GitHub: Phenospy](#)
+  - [VS Code]()
+  - [GitHub: Phenoscript VS Code](https://github.com/sergeitarasov/vscode-phenoscript)
+  - [GitHub: Phenospy](https://github.com/sergeitarasov/PhenoScript)
+  - [Phenoscape: Guide to Character Annotation](https://wiki.phenoscape.org/wiki/Guide_to_Character_Annotation)
   
 </div>
 
@@ -22,5 +27,5 @@
 
 ## Welcome
 
-Welcome to Phenoscript & Phenospy GitHub pages! Here you can find tutorials and documentation here for Phenoscript & Phenospy, as well as other methods dealing with sematic description of phenotypes.
+Welcome to Phenoscript & Phenospy GitHub pages! Here you can find tutorials and documentation for Phenoscript & Phenospy, as well as for the other methods dealing with semantic descriptions of phenotypes.
 
