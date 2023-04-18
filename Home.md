@@ -10,7 +10,7 @@
 ## General Workflow
 
 
-In general, the steps involved in creating semantic descriptions with Pheoscript are as - follows:
+In general, the steps involved in creating semantic descriptions with Pheoscript are as follows:
 
 - Install [Phenoscript for VS Code](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code), and the [Phenospy Python package](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy).
 
@@ -19,12 +19,12 @@ In general, the steps involved in creating semantic descriptions with Pheoscript
 - Describe your phenotypes in VS Code using Phenoscipt.
   - See [Quick Start](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
   
-- Convert Phenoscipt code into OWL using Phenospy.
+- Convert Phenoscipt code into OWL file using Phenospy.
   - See [Quick Start](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
 
-- Using OWL, you can:
+- Using OWL file, you can:
 
-  - Create an [annotated natural language descriptions]((https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)) in Markdown format.
+  - Create an [annotated natural language descriptions](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start) in Markdown format.
 
   - Submit OWL to Pheno-Repo (under development).
 
