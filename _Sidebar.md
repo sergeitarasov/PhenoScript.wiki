@@ -21,6 +21,7 @@
   - [GitHub: Phenoscript VS Code](https://github.com/sergeitarasov/vscode-phenoscript)
   - [GitHub: Phenospy](https://github.com/sergeitarasov/PhenoScript)
   - [Phenoscape: Guide to Character Annotation](https://wiki.phenoscape.org/wiki/Guide_to_Character_Annotation)
+  - [Protege: ontology viewer](https://protege.stanford.edu/)
   
 </div>
 
