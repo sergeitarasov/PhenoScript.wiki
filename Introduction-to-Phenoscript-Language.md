@@ -8,14 +8,14 @@ The comments are indicated by the symbol `#`.
 
 In semantic descriptions, most edges refer to the object properties, such as `has_part`, `bearer_of`, and their inverses. To improve the readability of Phenoscript descriptions, aliases can be used instead of those long labels. Phenoscript has the following aliases:
 
-- `>` *has_part*
-- `<` *part_of*
-- `>>` *has_characteristic (=bearer of)*
-- `<<` *inheres_in*
-- `->` *encircles*
-- `<-` *encircled_by*
-- `|>|` *increased_in_magnitude_relative_to*
-- `|<|` *decreased_in_magnitude_relative_to*
+- `>` [has_part](http://purl.obolibrary.org/obo/BFO_0000051)
+- `<` [part_of](http://purl.obolibrary.org/obo/BFO_0000050)
+- `>>` [has_characteristic (=bearer of)](http://purl.obolibrary.org/obo/RO_0000053)
+- `<<` [inheres_in](http://purl.obolibrary.org/obo/RO_0000052)
+- `->` [encircles](http://purl.obolibrary.org/obo/AISM_0000078)
+- `<-` [encircled_by](http://purl.obolibrary.org/obo/AISM_0000079)
+- `|>|` [increased_in_magnitude_relative_to](http://purl.obolibrary.org/obo/RO_0015007)
+- `|<|` [decreased_in_magnitude_relative_to](http://purl.obolibrary.org/obo/RO_0015008)
 
 Aliases can be customized by the user. The instructions will follow.
 
