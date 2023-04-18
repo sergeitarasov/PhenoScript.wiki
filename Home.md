@@ -5,7 +5,7 @@
 
 # Phenoscript & Phenospy User Guide
 
-*-- From description to knowledge --*
+*From description to knowledge ...*
 
 ## General Workflow
 
