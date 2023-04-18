@@ -4,6 +4,19 @@ Here are all the general rules for writing Phenoscript descriptions.
 
 The comments are indicated by the symbol `#`.
 
+## Aliases:
+
+In semantic descriptions, most edges refer to the object properties, such as `has_part`, `bearer_of`, and their inverses. To improve the readability of Phenoscript descriptions, aliases can be used instead of those long labels. Phenoscript has the following aliases:
+
+- `>` *has_part*
+- `<` *part_of*
+- `>>` *has_characteristic (=bearer of)*
+- `<<` *inheres_in*
+- `|>|` *increased_in_magnitude_relative_to*
+- `|<|` *decreased_in_magnitude_relative_to*
+
+Aliases can be customized by the user. The instructions will follow.
+
 ## Code Blocks
 
 Phenoscript requires semantic statements to be declared within OTU (Operational Taxonomic Unit) code blocks. As a general rule, an OTU block corresponds to a particular species or specimen. There are two sublocks in each OTU block. A sublock DATA contains statements regarding metadata for an OTU. Statements about traits are included in the sublock TRAITS. Curly braces are used to define blocks and subblocks. There can be multiple OTU blocks in a Phenoscript file.
@@ -83,6 +96,10 @@ All nodes in this example are class nodes except 'Helictopleurus sicardi' (strin
 </details>
 
 
+
+
+
+
 ## Edges: `.E`
 
 Edges correspond to **object properties (OP)**, **data properties (DP)**, and **annotation properties (AP)** in ontology. VSCode Snippets indicate edge type as (OP), (DP), or (AP) respectively. 
@@ -94,42 +111,282 @@ Due to the fact that Phenoscript does not check whether the edge type has been u
 
 Note, the OP and DP edges are those that will be used when reasoning about ontologies. AP edges serve merely as annotations and are not used for reasoning.
 
+<details>
 
-## Aliases:
+  <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
+  
+  ```py
 
-In semantic descriptions, most edges refer to the object properties, such as `has_part`, `bearer_of`, and their inverses. To improve the readability of Phenoscript descriptions, aliases can be used instead of those long labels. Phenoscript has the following aliases:
+OTU = {
+  DATA = {
+    uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
+  }
 
-- `>` *has_part*
-- `<` *part_of*
-- `>>` *has_characteristic (=bearer of)*
-- `<<` *inheres_in*
-- `|>|` *increased_in_magnitude_relative_to*
-- `|<|` *decreased_in_magnitude_relative_to*
+  TRAITS = {
+    uberon-male_organism:id-1 >> pato-length .iao-is_quality_measured_as 
+      iao-measurement_datum:md-92e99a .iao-has_measurement_unit_label unit-millimeter;
+		  
+    iao-measurement_datum:md-92e99a .iao-has_measurement_value 2.0;
+  }
+}
+  ```
 
-Aliases can be customized by the user. The instructions will follow.
+In this example all edges are OPs except '.rdfs-label' (AP) and '.iao-has_measurement_value' (DP). Here is the semantic graph:
+
+  ```mermaid
+  graph LR
+
+      A(uberon-male_organism:id-1) -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+      A(uberon-male_organism:id-1) -- .bearer_of --> C(pato-length)
+      C(pato-length) -- .iao-is_quality_measured_as --> C1(measurement_datum:md-92e99a)
+      C1(measurement_datum:md-92e99a) -- .iao-has_measurement_unit_label --> Un(unit-millimeter)
+      C1(measurement_datum:md-92e99a) -- .iao-has_measurement_value --> Val(2.0)
+
+      linkStyle default stroke:#0077be
+      linkStyle 0 stroke:orange
+      linkStyle 4 stroke:green
+      style Val fill:green
+      style B fill:orange   ;
+
+  ```
+
+</details>
+
+
+
+
+
+
+
+
 
 
 ## Node Lists: `(N1, N2, N3)`
 
-Node lists are constructs that enable a node to be linked compactly with multiple nodes. A node list is defined by parentheses `(...)`. A statement such as `N1 .E (N2, N3, N4);` indicates that N1 is linked to N2, N3, N4 through .E.
+Node lists are constructs that enable a node to be linked with multiple nodes by compact writing. A node list is defined by parentheses `(...)`. A statement such as `N1 .E (N2, N3, N4)` indicates that N1 is linked to each node in the list (i.e., N2, N3, N4) through .E.
+
+
+<details>
+
+  <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
+  
+  ```py
+
+OTU = {
+  DATA = {
+    uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
+  }
+
+  TRAITS = {
+    uberon-male_organism:id-1 > (aism-protibia, aism-mesotibia) >> pato-red; 
+   }
+}
+
+  ```
+
+This example translates into graph as:
+
+  ```mermaid
+  graph LR
+
+      A(uberon-male_organism:id-1) -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+      A(uberon-male_organism:id-1) -- .has_part --> C(aism-protibia)
+      A(uberon-male_organism:id-1) -- .has_part --> C1(aism-mesotibia)
+      C(aism-protibia) -- .bearer_of --> R(pato-red)
+      C1(aism-mesotibia) -- .bearer_of --> R(pato-red)
+
+      linkStyle default stroke:#0077be
+      linkStyle 0 stroke:orange
+      style B fill:orange   ;
+
+  ```
+
+</details>
+
+
+
+
+
+
+
 
 ## Nested Node Lists: `(N1 .E N2)`
 
-A nested list is similar to a node list, but it defines more complex relationships. A nested list statement such as `N1 .E1 (N2 .E2 N3);` indicates that N1 is linked to N2 and N3 by .E1. In addition, N2 is linked to N3 by .E2.
+A nested list is similar to a node list, but it defines more complex relationships. A nested list statement such as `N1 .E1 (N2 .E2 N3)` indicates that N1 is linked to each node in the list (i.e., N2 and N3) by .E1. In addition, N2 is linked to N3 by .E2. 
+
+It is unclear how useful this construct will be and whether it will be used frequently. It is best to avoid using it without any valid reason for now.
+
+
+<details>
+
+  <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
+  
+  ```py
+
+
+OTU = {
+  DATA = {
+    uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
+  }
+
+  TRAITS = {
+    uberon-male_organism:id-1 > (aism-protibia > aism-cuticular_seta); 
+    }
+}
+
+  ```
+
+This example translates into graph as:
+
+  ```mermaid
+  graph LR
+
+      A(uberon-male_organism:id-1) -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+      A(uberon-male_organism:id-1) -- .has_part --> C(aism-protibia)
+      A(uberon-male_organism:id-1) -- .has_part --> C1(aism-cuticular_seta)
+      C(aism-protibia) -- .has_part --> C1(aism-cuticular_seta)
+
+      linkStyle default stroke:#0077be
+      linkStyle 0 stroke:orange
+      style B fill:orange   ;
+
+  ```
+
+</details>
+
+
+
+
+
 
 
 ## Negation Operator: `!`
 
-Negation is expressed using the operator `!`. In Phenoscript, it is used to indicate the absence of a particular structure. It should be placed before the relevant edge. For instance, the statement `head !.has_part eyes` indicates that the eyes are absent. In this example, Phenoscript creates an individual that belongs to the class `head` and to the class `not (has_part some eye)`. There will be no separate individual for class `eye`, since the absence of eyes indicates a lack of observation and therefore of the individual that defines that observation. 
+Negation is expressed using the operator `!`. In Phenoscript, it is used to indicate the absence of a particular structure. It should be placed before the relevant edge. For instance, the statement `uberon-organism !> eyes` indicates that the eyes are absent. In this example, Phenoscript creates an individual that belongs to the class `uberon-organism` and to the class `not (has_part some eye)`. There will be no separate individual for the class `eye`, since the absence of eyes indicates a lack of observation and therefore of the individual that defines that observation. 
 
-Note, only certain edges can be followed by `!` since many negations may have no ontological meaning. So far, negations should only be used in conjunction with `has_part` and `encircles` OP edges.
+Note, only certain edges can be followed by `!` since many negations may have no ontological meaning or available models to reason about this meaning. So far, negations should only be used in conjunction with certain OP edges (e.g., `has_part` and `encircles`).
+
+
+<details>
+
+  <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
+  
+  ```py
+
+
+OTU = {
+  DATA = {
+    uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
+  }
+
+  TRAITS = {
+    uberon-male_organism:id-1 !> aism-protibia; 
+    }
+}
+
+  ```
+
+This example means that protibia are absent. Its semantic graph is:
+
+  ```mermaid
+  graph LR
+
+      A("uberon-male_organism:id-1<br>&<br>NOT (has_part SOME aism-protibia)") -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+
+      linkStyle default stroke:#0077be
+      linkStyle 0 stroke:orange
+      style B fill:orange   ;
+
+  ```
+
+</details>
+
+
+
+
+
+
 
 
 ## Personalized Tags: `:`
 
-Phenoscript tags are used to identify the same individual in different parts of the file, since statements about the same individual may appear on different lines. A personalized tag, which is an alphanumeric identifier attached to the node via `:` operator, can be used to indicate that individuals in different lines are the same. When individuals are not tagged, Phenoscript treats them as separate individuals and assigns them unique identifiers. It is important to use tags to avoid illogical statements such as that a species has two heads. 
+Phenoscript tags are used to identify the same individual in different parts of the file, since statements about the same individual may appear on different lines. A personalized tag, which is an alphanumeric identifier attached to the node via `:` operator, can be used to indicate that individuals in different lines are the same. When individuals are not tagged, Phenoscript treats them as separate individuals and assigns them unique identifiers. In order to avoid illogical statements, tags are needed. An illogical example would be a species having two heads, or traits from the same organism being associated with different individuals.
 
 Any alphanumeric expression can be used as a tag. Instead of constantly creating new tags, you can use the snippet *id tag*, which generates a random alphanumeric string that is unique across all statements.
+
+
+
+<details>
+
+  <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
+  
+### With Tag:
+
+  ```py
+
+
+OTU = {
+    DATA = {
+      uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
+    }
+
+    TRAITS = {
+      uberon-male_organism:id-1 > aism-protibia; 
+    }
+}
+
+  ```
+
+  ```mermaid
+  graph LR
+
+      A("uberon-male_organism:id-1") -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+      A("uberon-male_organism:id-1") -- .has_part --> C(aism-protibia)
+
+      linkStyle default stroke:#0077be
+      linkStyle 0 stroke:orange
+      style B fill:orange   ;
+
+  ```
+
+---
+
+### Without Tag:
+
+  ```py
+
+
+OTU = {
+    DATA = {
+      uberon-male_organism .rdfs-label 'Helictopleurus sicardi';
+    }
+
+    TRAITS = {
+      uberon-male_organism > aism-protibia; 
+    }
+}
+
+  ```
+
+  ```mermaid
+  graph LR
+
+      A("uberon-male_organism") -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+      D("uberon-male_organism") -- .has_part --> C(aism-protibia)
+
+      linkStyle default stroke:#0077be
+      linkStyle 0 stroke:orange
+      style B fill:orange   ;
+
+  ```
+
+</details>
+
+
+
+
+
+
 
 
 ## Command Lists: `[...]`
@@ -139,6 +396,42 @@ The command list is defined by square brackets `N[...]` that follow a class node
 The available commands:
 
 - `linksTraits` (*Usage:* `[linksTraits = True]`). By using this command, traits can be linked to specific organisms for downstream queries. As soon as a node in the DATA subblock is marked as `linksTraits = True`, it will be related to all other nodes in the TRAITS subblock via the `has_trait` annotation. Only use the linksTraits command for organismal nodes.
+
+  <details>
+
+    <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
+    
+    ```py
+
+
+  OTU = {
+    DATA = {
+      uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
+    }
+
+    TRAITS = {
+      uberon-male_organism:id-1 !> aism-protibia; 
+      }
+  }
+
+    ```
+
+  This example means that protibia are absent. Its semantic graph is:
+
+    ```mermaid
+    graph LR
+
+        A("uberon-male_organism:id-1<br>&<br>NOT (has_part SOME aism-protibia)") -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+
+        linkStyle default stroke:#0077be
+        linkStyle 0 stroke:orange
+        style B fill:orange   ;
+
+    ```
+
+  </details>
+
+
 
 - `exclude` (*Usage:* `[exclude = True]`). By using this command, a node in the TRAITS subblock is excluded from being linked via `has_trait` annotation with a `linksTraits = True` node. When you use individuals from different OTUs in the TRAITS subblock, you must use this command. A good example of this would be when comparing entity of one OTU with another.
 
