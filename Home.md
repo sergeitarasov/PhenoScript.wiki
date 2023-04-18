@@ -14,7 +14,7 @@ In general, the steps involved in creating semantic descriptions with Pheoscript
 
 - Install [Phenoscript for VS Code](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code), and the [Phenospy Python package](https://github.com/sergeitarasov/PhenoScript/wiki/Install-Phenospy).
 
-- [Configure your project and snippets](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Snippets-and-Project.md).
+- Configure [your project and snippets](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Snippets-and-Project).
 
 - Describe your phenotypes in VS Code using Phenoscipt.
   - See [Quick Start](https://github.com/sergeitarasov/PhenoScript/wiki/Quick-start)
