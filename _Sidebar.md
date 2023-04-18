@@ -6,6 +6,7 @@
   
   ## Navigation
   
+  - [Home](https://github.com/sergeitarasov/PhenoScript/wiki)
   - [Intro to Phenoscript Language](https://github.com/sergeitarasov/PhenoScript/wiki/Introduction-to-Phenoscript-Language)
   - [About Semantic Descriptions](https://github.com/sergeitarasov/PhenoScript/wiki/General-Concept)
   - [Install Phenoscript](https://github.com/sergeitarasov/PhenoScript/wiki/Configure-Phenoscript-VS-Code)
