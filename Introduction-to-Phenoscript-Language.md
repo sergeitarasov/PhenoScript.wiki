@@ -426,13 +426,13 @@ The available commands:
         C(aism-protibia) -- .bearer_of --> R(pato-red)
         A(uberon-male_organism:id-1) -- .has_trait --> C(aism-protibia)
         A(uberon-male_organism:id-1) -- .has_trait --> R(pato-red)
-        A(uberon-male_organism:id-1) -- .has_trait --> A(uberon-male_organism:id-1)
+        
 
         linkStyle default stroke:#0077be
         linkStyle 0 stroke:orange
         linkStyle 3 stroke:orange
         linkStyle 4 stroke:orange
-        linkStyle 5 stroke:orange
+       
         style B fill:orange   ;
 
     ```
@@ -532,11 +532,13 @@ The available commands:
 
   <details>
 
+  Below are two equivalent versions of the code.
+
     <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
     
     ```py
 
-
+  # Version 1:
   OTU = {
       DATA = {
         uberon-male_organism[this = True] .rdfs-label 'Helictopleurus sicardi';
@@ -547,8 +549,7 @@ The available commands:
       }
   }
 
-  # The above is the same as this:
-    
+  # Version 2:
   OTU = {
       DATA = {
         uberon-male_organism:id-1 .rdfs-label 'Helictopleurus sicardi';
@@ -568,7 +569,7 @@ The available commands:
 
   <details>
 
-  The code below places the individual uberon-male_organism in two classes: uberon-male_organism and dwc-Organism.
+  The code below places the individual *uberon-male_organism* in two classes: uberon-male_organism and dwc-Organism.
 
     <summary><b><i>:mag: Example: Click to Expand</b></i></summary>
     
@@ -587,4 +588,20 @@ The available commands:
 
     ```
 
+    ```mermaid
+    graph LR
+
+        A("uberon-male_organism<br>AND<br>dwc-Organism") -- .rdfs-label --> B(<font color=black>Helictopleurus sicardi)
+        A("uberon-male_organism<br>AND<br>dwc-Organism") -- .has_part --> C(aism-protibia)
+
+        linkStyle default stroke:#0077be
+        linkStyle 0 stroke:orange
+        style B fill:orange   ;
+
+    ```
+
+
   </details>
+
+
+
