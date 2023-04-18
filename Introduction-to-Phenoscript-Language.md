@@ -12,6 +12,8 @@ In semantic descriptions, most edges refer to the object properties, such as `ha
 - `<` *part_of*
 - `>>` *has_characteristic (=bearer of)*
 - `<<` *inheres_in*
+- `->` *encircles*
+- `<-` *encircled_by*
 - `|>|` *increased_in_magnitude_relative_to*
 - `|<|` *decreased_in_magnitude_relative_to*
 
