@@ -21,7 +21,7 @@ Aliases can be customized by the user. The instructions will follow.
 
 ## Code Blocks
 
-Phenoscript requires semantic statements to be declared within OTU (Operational Taxonomic Unit) code blocks. As a general rule, an OTU block corresponds to a particular species or specimen. There are two sublocks in each OTU block. A sublock DATA contains statements regarding metadata for an OTU. Statements about traits are included in the sublock TRAITS. Curly braces are used to define blocks and subblocks. There can be multiple OTU blocks in a Phenoscript file.
+Phenoscript requires semantic statements to be declared within OTU (Operational Taxonomic Unit) code blocks. As a general rule, an OTU block corresponds to a particular species or specimen. There are two sublocks in each OTU block. A sublock DATA contains statements regarding metadata for an OTU. Statements about traits are included in the sublock TRAITS. Curly braces are used to define blocks and subblocks. There can be multiple OTU blocks in a Phenoscript file. To insert use snippet `tmp insrt OTU`.
 
 ```py
 # this is a comment
@@ -46,14 +46,14 @@ N .E N .E;
 
 There are three types of nodes: **class nodes**, **numerical nodes**, and **string nodes**.
 
-**Class nodes.** The class nodes correspond to the ontology classes. A class node is created by selecting the appropriate term from the snippets marked with (C), which indicates it is an ontology class. Creating a node  in Phenoscript with the name of a particular class X will result in an individual belonging to that class.
+- **Class nodes.** The class nodes correspond to the ontology classes. A class node is created by selecting the appropriate term from the snippets marked with (C), which indicates it is an ontology class. Creating a node  in Phenoscript with the a snippet of a particular class X will result in an individual belonging to that class X.
 
-**Numerical nodes.** There are two subtypes of numerical nodes: integers and reals. These nodes have different usage. As an example, integers are used to indicate the number of digits, while reals are used to indicate length and other real-valued entities.
+- **Numerical nodes.** There are two subtypes of numerical nodes: integers and reals. These nodes have different usage. As an example, integers are used to indicate the number of digits, while reals are used to indicate length and other real-valued entities.
 
-- **Integer node** is identified by specifying an integer value (e.g., 2).
-- **Real node** is identified by specifying a decimal number (e.g., 2.0). 
+  - **Integer node** is identified by specifying an integer value (e.g., 2).
+  - **Real node** is identified by specifying a decimal number (e.g., 2.0). 
 
-**String nodes.** The string nodes are defined using single quotes (' ') or double quotes (" "). Users can define any string they wish.
+- **String nodes.** The string nodes are defined using single quotes (' ') or double quotes (" "). Users can define any string they wish.
 
 
 <details>
@@ -165,7 +165,7 @@ In this example all edges are OPs except '.rdfs-label' (AP) and '.iao-has_measur
 
 ## Node Lists: `(N1, N2, N3)`
 
-Node lists are constructs that enable a node to be linked with multiple nodes by compact writing. A node list is defined by parentheses `(...)`. A statement such as `N1 .E (N2, N3, N4)` indicates that N1 is linked to each node in the list (i.e., N2, N3, N4) through .E.
+A node list enables a node to be linked with multiple nodes by using compact notation. The node list is defined by parentheses `(...)`. A statement such as `N1 .E (N2, N3, N4)` indicates that N1 is linked to each node in the list (i.e., N2, N3, N4) through .E.
 
 
 <details>
@@ -266,7 +266,7 @@ This example translates into graph as:
 
 Negation is expressed using the operator `!`. In Phenoscript, it is used to indicate the absence of a particular structure. It should be placed before the relevant edge. For instance, the statement `uberon-organism !> eyes` indicates that the eyes are absent. In this example, Phenoscript creates an individual that belongs to the class `uberon-organism` and to the class `not (has_part some eye)`. There will be no separate individual for the class `eye`, since the absence of eyes indicates a lack of observation and therefore of the individual that defines that observation. 
 
-Note, only certain edges can be followed by `!` since many negations may have no ontological meaning or available models to reason about this meaning. So far, negations should only be used in conjunction with certain OP edges (e.g., `has_part` and `encircles`).
+Note, only certain edges can be used with `!` since many negations may have no ontological meaning or no available models to reason about this meaning. So far, negations should only be used in conjunction with certain OP edges (e.g., `has_part` and `encircles`).
 
 
 <details>
