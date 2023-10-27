@@ -96,3 +96,103 @@ This handy feature allows you to quickly find the same words and subwords in the
 ```
 
 5. Save the settings.json file. You're done! VS Code may need to be restarted.
+
+
+
+
+## Enable Colorful Comments
+
+Enabling colorful comments is a helpful way to visually distinguish various file sections and highlight reviewer suggestions.
+
+1. To achieve this, you can install the [Highlight package](https://marketplace.visualstudio.com/items?itemName=fabiospampinato.vscode-highlight) and configure your settings.json as previously outlined in the earlier step.
+2. Open VS Code and press the Ctrl+Shift+P shortcut (or “Cmd+Shift+P on macOS) to access the Command Palette. 
+3. In the Command Palette's search bar type “settings.json” and from the drop-down menu select "Open User Settings JSON". It will open the settings.json file.
+4. Add the text embedded within this scope `"highlight.regexes": {...},` to the settings.json. So, the final text in the file looks like this:
+
+
+```json
+{
+
+"security.workspace.trust.untrustedFiles": "open",
+
+"[phs]": {"editor.wordBasedSuggestions": false },
+
+
+
+"highlight.regexes": {
+    "(#// ?OTUName:?)(.*)": {
+    "filterLanguageRegex": "phs",
+    "decorations": [
+        {
+        "overviewRulerColor": "#055d60",
+        "backgroundColor": "#055d60",
+        "color": "#ffffff",
+        "fontWeight": "bold"
+        },
+        {
+        "backgroundColor": "#ffcc00",
+        "color": "#1f1f1f"
+        }
+    ]
+    },
+    "(#// FIXIT:?)(.*)": {
+        "filterLanguageRegex": "phs",
+        "decorations": [
+        {
+            "overviewRulerColor": "#d90000",
+            "backgroundColor": "#d90000",
+            "color": "#1f1f1f",
+            "fontWeight": "bold"
+        },
+        {
+            "backgroundColor": "#ff0000",
+            "color": "#1f1f1f"
+        }
+        ]
+        },
+        "(#// RES:?)(.*)": {
+        "filterLanguageRegex": "phs",
+        "decorations": [
+            {
+            "overviewRulerColor": "#1292B2",
+            "backgroundColor": "#1292B2",
+            "color": "#1f1f1f",
+            "fontWeight": "bold"
+            },
+            {
+            "backgroundColor": "#00CCFF",
+            "color": "#1f1f1f"
+            }
+        ]
+        },
+        "(#/)( .*)": {
+        "filterLanguageRegex": "phs",
+        "decorations": [
+            {
+            "overviewRulerColor": "#7DAA23",
+            "backgroundColor": "#7DAA23",
+            "color": "#1f1f1f",
+            "fontWeight": "bold"
+            },
+            {
+            "backgroundColor": "#A6E22E",
+            "color": "#1f1f1f"
+            }
+        ]
+        },
+    "(?<=^|\\W|_)(#[a-f0-9]{3,4}|#[a-f0-9]{6}|#[a-f0-9]{8}|rgba?\\s*\\([^)]*?\\)|hsla?\\s*\\([^)]*?\\)|aliceblue|antiquewhite|aqua|aquamarine|azure|beige|bisque|black|blanchedalmond|blue|blueviolet|brown|burlywood|cadetblue|chartreuse|chocolate|coral|cornflowerblue|cornsilk|crimson|cyanaqua|darkblue|darkcyan|darkgoldenrod|darkgray|darkgreen|darkgrey|darkkhaki|darkmagenta|darkolivegreen|darkorange|darkorchid|darkred|darksalmon|darkseagreen|darkslateblue|darkslategray|darkslategrey|darkturquoise|darkviolet|deeppink|deepskyblue|dimgray|dimgrey|dodgerblue|firebrick|floralwhite|forestgreen|fuchsia|gainsboro|ghostwhite|gold|goldenrod|gray|green|greenyellow|grey|honeydew|hotpink|indianred|indigo|ivory|khaki|lavender|lavenderblush|lawngreen|lemonchiffon|lightblue|lightcoral|lightcyan|lightgoldenrodyellow|lightgray|lightgreen|lightgrey|lightpink|lightsalmon|lightseagreen|lightskyblue|lightslategray|lightslategrey|lightsteelblue|lightyellow|lime|limegreen|linen|magenta|maroon|mediumaquamarine|mediumblue|mediumorchid|mediumpurple|mediumseagreen|mediumslateblue|mediumspringgreen|mediumturquoise|mediumvioletred|midnightblue|mintcream|mistyrose|moccasin|navajowhite|navy|oldlace|olive|olivedrab|orange|orangered|orchid|palegoldenrod|palegreen|paleturquoise|palevioletred|papayawhip|peachpuff|peru|pink|plum|powderblue|purple|rebeccapurple|red|rosybrown|royalblue|saddlebrown|salmon|sandybrown|seagreen|seashell|sienna|silver|skyblue|slateblue|slategray|slategrey|snow|springgreen|tan|teal|thistle|turquoise|violet|wheat|white|whitesmoke|yellow|yellowgreen)(?=\\W|_|$)": [
+        {
+        "rangeBehavior": 1,
+        "borderWidth": "1px",
+        "borderColor": "$1",
+        "borderStyle": "solid"
+        }
+    ]
+},
+
+
+
+"settingsSync.ignoredSettings": []
+}
+
+```
