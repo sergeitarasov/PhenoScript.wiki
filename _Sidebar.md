@@ -19,6 +19,7 @@
   ## Links
   
   - [VS Code]()
+  - [Awesome Semantic Web](https://github.com/semantalytics/awesome-semantic-web?utm_source=chatgpt.com)
   - [GitHub: Phenoscript VS Code](https://github.com/sergeitarasov/vscode-phenoscript)
   - [GitHub: Phenospy](https://github.com/sergeitarasov/PhenoScript)
   - [Phenoscape: Guide to Character Annotation](https://wiki.phenoscape.org/wiki/Guide_to_Character_Annotation)
